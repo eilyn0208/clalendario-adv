@@ -2,12 +2,12 @@
 // Para archivos multimedia, guárdalos en public (por ejemplo public/images/foto.jpg)
 // y usa la ruta desde la raíz: /images/foto.jpg.
 export const surprises = [
-  { day: 13, title: "Feliz mes 28 amor", content: { type: "pdf", src: "Public/pdfs/13 DIC.pdf", title: "Carta" } },
-  { day: 14, title: "Donde empezó", content: { type: "image", src: "Public/images/WhatsApp Image 2026-12-13 at 12.58.04 PM.jpeg", alt: "la pregunta más importante" } },
+  { day: 13, title: "Feliz mes 28 amor", content: { type: "pdf", src: "pdfs/13 DIC.pdf", title: "Carta" } },
+  { day: 14, title: "Donde empezó", content: { type: "image", src: "images/WhatsApp Image 2026-12-13 at 12.58.04 PM.jpeg", alt: "la pregunta más importante" } },
   { day: 15, title: "Una canción", content: { type: "link", url: "https://open.spotify.com/intl-es/track/7tDx0K95Kh2V8RAqtpeM8r?si=bc4fc52be23a498b", label: "Abrir sorpresa" } },
   { day: 16, title: "Un poema", message: "Entendí que el amor no son mariposas alborotadas, ni vértigos efímeros; Es encontrar la mano que siempre busca la mía, los ojos que siempre quieren verme. Es la magia de que cualquier día se sienta como el mejor de todos." },
   { day: 17, title: "Una sorpresa", message: "Búscame hoy para dártela" },
-  { day: 18, title: "Nuestra primer navidad juntos", content: { type: "image", src: "Public/images/WhatsApp Image 2026-12-13 at 12.58.05 PM.jpeg", alt: "Una foto especial" } },
+  { day: 18, title: "Nuestra primer navidad juntos", content: { type: "image", src: "images/WhatsApp Image 2026-12-13 at 12.58.05 PM.jpeg", alt: "Una foto especial" } },
   { day: 19, title: "Feliz cumpleaños amor", message: "tendrás una sorpresa más tarde." },
   { day: 20, title: "Un recuerdo a nuestras primeras vacaciones", content: { type: "link", url: "https://youtu.be/7J8Oz7bHK3I?si=ODtKrl0GMz5y9g8H", label: "Abrir video" } },
   { day: 21, title: "Otra sorpresa", message: "Te la daré cuando nos veamos" },
